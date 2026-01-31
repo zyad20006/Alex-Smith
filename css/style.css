@@ -1,0 +1,148 @@
+header{
+    background-image: url(/images/slider-02.jpg);
+    background-size: 100% 100%;
+    height: 100vh;
+    position: relative;
+
+}
+nav{
+    z-index: 100000;
+}
+.black{
+position: absolute;
+height: 100vh;
+width: 100%;
+display: flex;
+flex-direction: column;
+align-items: center;
+color: white;
+justify-content: center;
+background-color: rgba(0, 0, 0, 0.401);
+}
+.black h1{
+    color: red;
+    font-size: 50px;
+}
+.about-img{
+    position: relative;
+    border-radius: 20px;
+    
+}
+.about-img img{
+        border-radius: 20px;
+
+}
+
+.b-img{
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    z-index: -1;
+    top: -2rem;
+    left: -3rem;
+    border: 5px solid black;
+    border-radius: 20px;
+}
+.a-img{
+    overflow: hidden;
+    position: relative;
+}
+.icons{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: larger;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.184);
+    position: absolute;
+    bottom: -100%;
+     transition: transform 0.3s ease; 
+}
+.about-img:hover  {
+    .icons{
+            transform: translateY(-100%);
+            border-radius: 20px;
+    }
+}
+.b{
+    border-bottom: 2px solid red ;
+   width: 20%;
+}
+.b2{
+    border-bottom: 1px solid red ;
+   
+}
+.s-title{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.l{
+    height: 100vh;
+}
+.obj {
+    transition: transform .5s ease, background-color .5s ease;
+}
+
+
+.obj:hover{
+    transform: translateY(-10px);
+    background-color: white;
+}
+.img1{
+    width: 30%;
+    position: relative;
+        overflow: hidden;
+
+}
+.p-b-img{
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.268);
+    position: absolute;
+    transition: transform .5s ease;
+
+}
+.img1:hover{
+    .p-b-img{
+        transform: translateY(-100%);
+    }
+}
+.b-c-img{
+    position: absolute;
+    height: 50vh;
+    width: 30%;
+background-color: red;
+top: -10rem;
+left: -15rem;
+transform: rotate(25deg);
+
+
+
+}
+.c-img{
+    z-index: 10;
+    height: 20vh;
+
+}
+
+
+.c-img img{
+    position: absolute;
+    border-radius: 50%;
+    z-index: 10;
+}
+.l{
+    height: 100vh;
+}
+footer{
+    height:20vh;
+
+}.f-icon i{
+    transition: color .5s ease;
+}
+.f-icon i:hover{
+    color: red;
+}
