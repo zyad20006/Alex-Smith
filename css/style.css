@@ -1,13 +1,14 @@
 header{
     background-image: url(/images/slider-02.jpg);
-    background-size: 100% 100%;
+    background-size: cover;
     height: 100vh;
     position: relative;
 
 }
 nav{
-    z-index: 100000;
+    z-index: 1000;
 }
+
 .black{
 position: absolute;
 height: 100vh;
@@ -117,7 +118,7 @@ background-color: rgba(0, 0, 0, 0.401);
 background-color: red;
 top: -10rem;
 left: -15rem;
-transform: rotate(25deg);
+transform: rotate(35deg);
 
 
 
@@ -140,9 +141,34 @@ transform: rotate(25deg);
 footer{
     height:20vh;
 
-}.f-icon i{
-    transition: color .5s ease;
 }
-.f-icon i:hover{
+.h{
+    transition: color .5s ease;
+    cursor: pointer;
+}
+.h:hover{
     color: red;
+}
+
+@media  screen and (max-width:1024px) {
+    .comment{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .c-img {
+       width: 100%;
+       display: flex;
+       justify-content: center;
+       margin-bottom: 2rem;
+    }
+    .b-c-img{
+        display: none;
+    }
+    .v-m{
+        display: flex;
+        flex-direction: column;
+    }
+   
+
 }
