@@ -151,6 +151,7 @@ footer{
 }
 
 @media  screen and (max-width:1024px) {
+   
     .comment{
         display: flex;
         flex-direction: column;
@@ -168,6 +169,9 @@ footer{
     .v-m{
         display: flex;
         flex-direction: column;
+    }
+    button{
+        padding: 1rem;
     }
    
 
